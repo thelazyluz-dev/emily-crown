@@ -1,5 +1,5 @@
 self.__A=[];
-/* Emily's Crown service worker. ver 1796064493
+/* Emily's Crown service worker. ver 1796078020
    page + everything else: network first (no-cache, so updates reach everyone right away), saved copy only when offline.
    image files a1-/a2-<hash>.js never change (new name each build): saved copy first. */
 const C = 'emc-1';
